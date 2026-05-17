@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuralFlow — AI That Thinks Ahead</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a class="logo" href="#">Neural<span>Flow</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" class="btn btn-outline">Log In</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-content">
+      <span class="badge">Now in Public Beta</span>
+      <h1 class="hero-headline">
+        Intelligence that<br />
+        <span class="gradient-text">scales with you</span>
+      </h1>
+      <p class="hero-sub">
+        NeuralFlow brings enterprise-grade AI processing, real-time analytics,
+        and infinite scalability to teams of every size — without the complexity.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Start for Free</a>
+        <a href="#features" class="btn btn-ghost">See How It Works</a>
+      </div>
+      <p class="hero-note">No credit card required &nbsp;·&nbsp; 14-day free trial</p>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <!-- Data also available at /api/features -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Built for <span class="gradient-text">modern AI workloads</span></h2>
+        <p>Everything your team needs to build, deploy, and scale intelligent systems.</p>
+      </div>
+      <div class="features-grid" id="features-grid">
+        <!-- Populated by JS fetch from /api/features; static fallback below -->
+        <div class="card feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+            </svg>
+          </div>
+          <h3>Neural Processing</h3>
+          <p>Harness distributed neural computation with sub-millisecond inference latency. Our proprietary runtime compresses and accelerates any model architecture.</p>
+          <ul class="feature-list">
+            <li>Multi-model orchestration</li>
+            <li>GPU / TPU auto-routing</li>
+            <li>&lt;1 ms P99 latency</li>
+          </ul>
+        </div>
+
+        <div class="card feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3>Real-time Analytics</h3>
+          <p>Stream millions of events per second through our analytics pipeline. Visualize model behavior, drift detection, and business KPIs in one unified dashboard.</p>
+          <ul class="feature-list">
+            <li>Live token-level telemetry</li>
+            <li>Anomaly & drift detection</li>
+            <li>Custom metric dashboards</li>
+          </ul>
+        </div>
+
+        <div class="card feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+              <line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/>
+            </svg>
+          </div>
+          <h3>Auto-scaling</h3>
+          <p>Traffic spike at 3 AM? NeuralFlow scales to zero and back in seconds. Pay only for what you use, with predictable burst capacity guaranteed by SLA.</p>
+          <ul class="feature-list">
+            <li>Scale-to-zero architecture</li>
+            <li>99.99% uptime SLA</li>
+            <li>Global edge deployment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICING ===================== -->
+  <!-- Data also available at /api/pricing -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Simple, <span class="gradient-text">transparent pricing</span></h2>
+        <p>Start free. Scale as you grow. No surprise invoices.</p>
+      </div>
+      <div class="pricing-grid" id="pricing-grid">
+        <!-- Populated by JS fetch from /api/pricing; static fallback below -->
+
+        <div class="card pricing-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price"><span class="price-amount">$29</span><span class="price-period">/mo</span></div>
+          <p class="plan-desc">Perfect for indie developers and small projects.</p>
+          <ul class="plan-features">
+            <li>1M tokens / month</li>
+            <li>3 concurrent models</li>
+            <li>Basic analytics</li>
+            <li>Community support</li>
+            <li class="disabled">Auto-scaling</li>
+            <li class="disabled">SLA guarantee</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline plan-cta">Get Started</a>
+        </div>
+
+        <div class="card pricing-card pricing-card--featured">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price"><span class="price-amount">$99</span><span class="price-period">/mo</span></div>
+          <p class="plan-desc">For growing teams that need performance and reliability.</p>
+          <ul class="plan-features">
+            <li>10M tokens / month</li>
+            <li>Unlimited models</li>
+            <li>Real-time analytics</li>
+            <li>Priority support</li>
+            <li>Auto-scaling</li>
+            <li>99.9% SLA</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary plan-cta">Start Pro Trial</a>
+        </div>
+
+        <div class="card pricing-card">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price"><span class="price-amount">Custom</span></div>
+          <p class="plan-desc">Unlimited scale, compliance, and white-glove support.</p>
+          <ul class="plan-features">
+            <li>Unlimited tokens</li>
+            <li>Dedicated infrastructure</li>
+            <li>Advanced analytics + audit logs</li>
+            <li>24/7 dedicated support</li>
+            <li>Auto-scaling + burst</li>
+            <li>99.99% SLA + custom contract</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline plan-cta">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner">
+      <div class="section-header">
+        <h2>Get in <span class="gradient-text">touch</span></h2>
+        <p>Questions, demos, or enterprise inquiries — we respond within one business day.</p>
+      </div>
+      <form class="contact-form card" action="/api/contact" method="POST" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your use case..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#">Neural<span>Flow</span></a>
+      <p class="footer-copy">&copy; 2026 NeuralFlow, Inc. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Status</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // ── Dynamic data from API endpoints ──────────────────────────────────────
+
+    // /api/features — enriches the feature cards with live data if available
+    fetch('/api/features')
+      .then(r => r.ok ? r.json() : null)
+      .catch(() => null)
+      .then(data => {
+        if (!data) return; // fall back to static HTML
+        // Caller can re-render #features-grid here if needed
+      });
+
+    // /api/pricing — enriches the pricing grid with live data if available
+    fetch('/api/pricing')
+      .then(r => r.ok ? r.json() : null)
+      .catch(() => null)
+      .then(data => {
+        if (!data) return; // fall back to static HTML
+      });
+
+    // ── Contact form (AJAX submit) ────────────────────────────────────────────
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const form = e.target;
+      const status = document.getElementById('form-status');
+      status.textContent = 'Sending...';
+      status.className = 'form-status';
+
+      try {
+        const res = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: form.name.value,
+            email: form.email.value,
+            message: form.message.value,
+          }),
+        });
+        if (res.ok) {
+          status.textContent = 'Message sent! We will be in touch soon.';
+          status.className = 'form-status success';
+          form.reset();
+        } else {
+          throw new Error('Server error');
+        }
+      } catch {
+        status.textContent = 'Something went wrong. Please try again.';
+        status.className = 'form-status error';
+      }
+    });
+
+    // ── Smooth scroll ─────────────────────────────────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+
+    // ── Nav background on scroll ──────────────────────────────────────────────
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav--scrolled', window.scrollY > 40);
+    }, { passive: true });
+  </script>
+
+</body>
+</html>
